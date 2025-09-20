@@ -1,0 +1,30 @@
+name: my_crossapp
+description: Crossplattform-app Android + Web (2 sidor, delad UI)
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/app_banner.png
+    - assets/icons/app_icon.png
+
+flutter_icons:
+  android: true
+  ios: false
+  web:
+    generate: true
+  image_path: "assets/icons/app_icon.png"
+  remove_alpha_ios: true
